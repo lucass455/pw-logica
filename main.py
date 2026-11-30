@@ -1,39 +1,87 @@
-#Desafio extra
+import pygame
 
-aluno = ""
 
-nota = 0
+pygame.init()
 
-lista = []
 
-conjunto = (aluno, nota)
+largura = 1366
+altura = 920
 
-ind = 1
 
-while aluno != "0":
-    print("Cadastro de alunos! Digite '0' para encerrar")
+tela = pygame.display.set_mode((largura, altura))
+pygame.display.set_caption("Jumper Ghost")
 
-    aluno = input("Digite o nome de um aluno: ")
+relogio = pygame.time.Clock()
 
-    nota = float(input("Digite a nota desse aluno: "))
-    conjunto = (aluno, nota)
-    lista.append(conjunto)
 
-lista.remove(lista[-1])
+fundo = (160, 155, 155)
+azul = (60, 60, 255)
+preto = (0, 0, 0)
 
-for i in lista:
-    if i[1] >= 7:
-        print(f"Aluno {ind} ({i[0]}) tirou a nota: {i[1]}... Situação: APROVADO :)")
-        ind += 1
 
-    else:
-        print(f"Aluno {ind} ({i[0]}) tirou a nota: {i[1]}... Situação: REAPROVADO :(")
-        ind += 1
+tamanho_pixel = 10
 
 
 
 
+fantasma = [
+    "0000000111111111110000000",
+    "0000001000000000001000000",
+    "0000001000000000001000000",
+    "0000010000000000000100000",
+    "0000010000000000000100000",
+    "0000100001100011000010000",
+    "0000100001100011000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100000000000000010000",
+    "0000100010001000100010000",
+    "0000010101010101010100000",
+    "0000001000100010001000000",
+    "0000000000000000000000000"
+]
+
+altura_fantasma = len(fantasma) * tamanho_pixel
 
 
+inicio_x = 550
+inicio_y = 325
 
+
+rodando = True
+while rodando:
+    for evento in pygame.event.get():
+
+        if evento.type == pygame.QUIT:
+            rodando = False
+
+
+    tela.fill((fundo))
+
+
+    for linha in range(len(fantasma)):
+        for coluna in range(len(fantasma[linha])):
+           
+            if fantasma[linha][coluna] == "1":
+                x = coluna * tamanho_pixel + inicio_x
+                y = linha * tamanho_pixel + inicio_y
+
+
+                pygame.draw.rect(
+                    tela, azul, (x, y, tamanho_pixel, tamanho_pixel)
+                )
+
+
+    pygame.display.update()
+
+
+pygame.quit()
 
