@@ -1,26 +1,28 @@
-dia = int(input("Digite um número (1 - 7): "))
+produtos = []
+precos = []
 
-match dia:
-    case 1:
-        print("Domingo")
+while True:
+    produto = input("\nNome do produto (ou 'sair'): ")
 
-    case 2:
-        print("Segunda-feira")
+    if produto.lower() == "sair":
+        break
 
-    case 3:
-        print("Terça-feira")
+    preco = float(input(f"Preço de {produto}: R$"))
+    produtos.append(produto)
+    precos.append(preco)
+    print(f"'{produto}' adicionado!")
 
-    case 4:
-        print("Quarta-feira")
 
-    case 5:
-        print("Quinta-feira")
+print("\n===== LISTA DE COMPRAS =====")
 
-    case 6:
-        print("Sexta-feira")
+if len(produtos) == 0:
+    print("Lista vazia!")
 
-    case 7:
-        print("Sábado")
-        
-    case _:
-        print("Inválido")
+else:
+    total = 0
+    for i in range(len(produtos)):
+        print(f"{i + 1}. {produtos[i]} - R${precos[i]}:.2f")
+        total += precos[i]
+
+        print(f"\nTotal: R$ {total:.2f}")
+        print(f"Quantidade de itens: {len(produtos)}")
