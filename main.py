@@ -1,38 +1,19 @@
-def dobro():
-    print(n * 2)
+def calcular_dobro(n):
+    return n * 2
 
-def triplo():
-    print(n * 3)
+def calcular_triplo(n):
+    return n * 3
 
-def metade():
-    print(n / 2)
+def calcular_metade(n):
+    return n / 2
 
 
 n = int(input("Digite um número: "))
 
-op  = ""
+dobro = calcular_dobro(n)
+triplo = calcular_triplo(n)
+metade = calcular_metade(n)
 
-while op != "4":
-
-    print("1- ver o dobro do número")
-    print("2- ver o triplo do número")
-    print("3- ver a metade do número")
-    print("4- sair")
-
-    op = input("Digite uma opção: ")
-
-    if op == "1":
-        dobro()
-
-    elif op == "2":
-        triplo()
-
-    elif op == "3":
-        metade()
-
-    elif op == "4":
-        break
-
-    else:
-        print("Digite uma opção que funcione")
-
+print(f"\nDobro: {dobro}")
+print(f"\nTriplo: {triplo}")
+print(f"\nMetade: {metade}")
