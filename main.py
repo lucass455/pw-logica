@@ -1,7 +1,8 @@
+def calc_aumento(salario):
+    return (salario * 15) / 100
+
 salario = float(input("Digite um salário: "))
 
-aumento = (salario * 15) / 100
+novo_salario = calc_aumento() + salario
 
-novo_salario = salario + aumento
-
-print(f"Seu salário era: {salario:.2f}, agora seu novo salário é: {novo_salario:.2f} R$!")
+print(f"Seu salário era: {salario:.2f}, agora seu novo salário com 15% de aumento é: {novo_salario:.2f} R$!")
