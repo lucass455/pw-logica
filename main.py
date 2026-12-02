@@ -1,28 +1,7 @@
-produto1 = input("\nDigite o nome do primeiro produto: ")
-preco1 = float(input("Digite seu preço: "))
-quantidade1 = int(input("Digite sua quantidade: "))
+salario = float(input("Digite um salário: "))
 
-produto2 = input("\nDigite o nome do segundo produto: ")
-preco2 = float(input("Digite seu preço: "))
-quantidade2 = int(input("Digite sua quantidade: "))
+aumento = (salario * 15) / 100
 
-produto3 = input("\nDigite o nome do terceiro produto: ")
-preco3 = float(input("Digite seu preço: "))
-quantidade3 = int(input("Digite sua quantidade: "))
+novo_salario = salario + aumento
 
-print("\n===== CARRINHO =====")
-print(f"\nProduto: {produto1}")
-print(f"quantidade: {quantidade1} x preço: {preco1}")
-print(f"Total: {quantidade1 * preco1}")
-
-print(f"\nProduto: {produto2}")
-print(f"quantidade: {quantidade2} x preço: {preco2}")
-print(f"Total: {quantidade1 * preco2}")
-
-print(f"\nProduto: {produto3}")
-print(f"quantidade: {quantidade3} x preço: {preco3}")
-print(f"Total: {quantidade3 * preco3}")
-
-
-
-
+print(f"Seu salário era: {salario:.2f}, agora seu novo salário é: {novo_salario:.2f} R$!")
