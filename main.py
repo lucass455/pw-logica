@@ -1,19 +1,28 @@
-def calcular_dobro(n):
-    return n * 2
+produto1 = input("\nDigite o nome do primeiro produto: ")
+preco1 = float(input("Digite seu preço: "))
+quantidade1 = int(input("Digite sua quantidade: "))
 
-def calcular_triplo(n):
-    return n * 3
+produto2 = input("\nDigite o nome do segundo produto: ")
+preco2 = float(input("Digite seu preço: "))
+quantidade2 = int(input("Digite sua quantidade: "))
 
-def calcular_metade(n):
-    return n / 2
+produto3 = input("\nDigite o nome do terceiro produto: ")
+preco3 = float(input("Digite seu preço: "))
+quantidade3 = int(input("Digite sua quantidade: "))
+
+print("\n===== CARRINHO =====")
+print(f"\nProduto: {produto1}")
+print(f"quantidade: {quantidade1} x preço: {preco1}")
+print(f"Total: {quantidade1 * preco1}")
+
+print(f"\nProduto: {produto2}")
+print(f"quantidade: {quantidade2} x preço: {preco2}")
+print(f"Total: {quantidade1 * preco2}")
+
+print(f"\nProduto: {produto3}")
+print(f"quantidade: {quantidade3} x preço: {preco3}")
+print(f"Total: {quantidade3 * preco3}")
 
 
-n = int(input("Digite um número: "))
 
-dobro = calcular_dobro(n)
-triplo = calcular_triplo(n)
-metade = calcular_metade(n)
 
-print(f"\nDobro: {dobro}")
-print(f"\nTriplo: {triplo}")
-print(f"\nMetade: {metade}")
