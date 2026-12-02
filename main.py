@@ -1,20 +1,10 @@
-print("\n===== CALCULADORA DE TEMPERATURAS =====")
+quant_horas = float(input("Quantas horas você trabalha por semana? "))
+preco_hora = float(input("Qual o preço da sua hora? "))
 
-print("\n1- Celsius para fahrenheit")
-print("2- Fahrenheit para celsius")
+sal_semanal = quant_horas * preco_hora
+sal_mensal = sal_semanal * 4
 
-op = input("\nO que você quer calcular? ")
-
-if op == "1":
-    celsius = float(input("Temperatura em celsius: "))
-    fahrenheit = (celsius * 1.8) + 32
-    print(f"{celsius}°C = {fahrenheit:.1f}°F")
-
-elif op == "2":
-    fahrenheit = float(input("Temperatura em fahrenheit: "))
-    celsius = (fahrenheit - 32) / 1.8
-    print(f"{fahrenheit}°F = {celsius:.1f}°C")
-
-else:
-    print("Opção inválida")
-
+print("===== SALÁRIOS =====")
+print(f"\nSeu salário semanal = horas por semana: {quant_horas}h x preço da hora {preco_hora} R$")
+print(f"\nLogo... Seu salário semanal é de: {sal_semanal:.2f} R$")
+print(f"\nE seu salário mensal é de: {sal_mensal:.2f} R$\n")
