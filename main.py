@@ -1,8 +1,20 @@
-def calc_aumento(salario):
-    return (salario * 15) / 100
+print("\n===== CALCULADORA DE TEMPERATURAS =====")
 
-salario = float(input("Digite um salário: "))
+print("\n1- Celsius para fahrenheit")
+print("2- Fahrenheit para celsius")
 
-novo_salario = calc_aumento() + salario
+op = input("\nO que você quer calcular? ")
 
-print(f"Seu salário era: {salario:.2f}, agora seu novo salário com 15% de aumento é: {novo_salario:.2f} R$!")
+if op == "1":
+    celsius = float(input("Temperatura em celsius: "))
+    fahrenheit = (celsius * 1.8) + 32
+    print(f"{celsius}°C = {fahrenheit:.1f}°F")
+
+elif op == "2":
+    fahrenheit = float(input("Temperatura em fahrenheit: "))
+    celsius = (fahrenheit - 32) / 1.8
+    print(f"{fahrenheit}°F = {celsius:.1f}°C")
+
+else:
+    print("Opção inválida")
+
